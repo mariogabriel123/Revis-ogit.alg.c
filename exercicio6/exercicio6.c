@@ -37,21 +37,19 @@ while: 8
 while: 9
 do: 10
 
-b) Qual a principal diferença entre o while e o do-while?
--------------------------------------------------------------------
-A principal diferença é o momento da verificação da condição. 
-O 'while' testa a condição ANTES de executar o bloco. O 'do-while'
-executa o bloco PRIMEIRO e só testa a condição no final.
+b) Qual a diferença entre o while e o do..while?
+   R: O 'while' testa a condição ANTES de executar o bloco. O 'do-while'
+      executa o bloco PRIMEIRO e só testa a condição no final.
 
-c) Em que situação o do-while é obrigatoriamente executado pelo menos uma vez?
--------------------------------------------------------------------
-O 'do-while' é SEMPRE executado pelo menos uma vez, independentemente
-de a condição ser verdadeira ou falsa, pois a checagem só ocorre 
-após a primeira execução do bloco.
+c) Como fica a implementação do bloco?
+   R: No 'while' o bloco fica entre chaves logo após a condição:
+      while (condicao) { ... }
+      No 'do-while' o bloco fica entre o 'do' e o 'while':
+      do { ... } while (condicao);
 
-d) Qual a vantagem do while em relação ao do-while?
--------------------------------------------------------------------
-A vantagem do 'while' é a segurança de impedir a execução do bloco
-caso a condição inicial já seja falsa, evitando operações indesejadas
-ou processamento desnecessário antes da validação.
+d) Qual a diferença entre while e for? Quando usar um ou outro?
+   R: O 'for' agrupa a inicialização, condição e incremento na mesma linha,
+      sendo ideal para quando sabemos o número EXATO de repetições.
+      O 'while' é ideal para quando NÃO sabemos quantas vezes o loop vai rodar,
+      dependendo de uma condição dinâmica para parar.
 */
